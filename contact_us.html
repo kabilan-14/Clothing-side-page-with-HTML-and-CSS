@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hype Haven | Contact Us</title>
+    
+    <link rel="stylesheet" href="contactcss.css">
+    
+    <link rel="icon" type="image/png" href="Hype Haven logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Hype <span>Haven</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="collection.html">Collections</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact_us.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-shopping-cart"></i>
+            <i class="fas fa-search"></i>
+        </div>
+    </header>
+
+    <section class="contact-hero">
+        <h2>Get In Touch</h2>
+        <p>We love to hear from you. Drop us a message below.</p>
+    </section>
+
+    <div class="contact-container">
+
+        <div class="form-wrapper">
+            <h3>Send Us a Message</h3>
+            
+            <form action="#" method="post">
+                
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="purpose">Purpose of Inquiry:</label>
+                    <select id="purpose" name="purpose" required>
+                        <option value="" disabled selected>Select a purpose</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="order_status">Order Status</option>
+                        <option value="product_inquiry">Product Inquiry</option>
+                        <option value="feedback">Feedback/Suggestions</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" placeholder="Brief subject of your message" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="btn submit-btn">Submit Inquiry</button>
+                    <button type="reset" class="btn reset-btn">Reset Form</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <p><strong>Address:</strong><br>No. 40, Main Street,<br>Maskeliya, Sri Lanka</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <p><strong>Phone:</strong><br>+94 77 640 2627</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <p><strong>Email:</strong><br>support@hypehaven.com</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-clock"></i>
+                <p><strong>Opening Hours:</strong><br>Mon - Sat: 9:00 AM - 8:00 PM<br>Sun: Closed</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Hype Haven</h3>
+                <p>Curating the freshest streetwear since 2024.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="collection.html">Shop All</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p>N0. 40, Main Street, Maskeliya, Sri Lanka</p>
+                <p>support@hypehaven.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Hype Haven. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
